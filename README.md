@@ -109,6 +109,39 @@ Vendors change their free tiers; the figures above are what the pacer enforces, 
 
 The interface is available in English, Spanish, Brazilian Portuguese, Japanese and Russian, following the fleet language switch. The glossary and lessons are fully written in English, Spanish and Brazilian Portuguese, with local examples (BMV, FIBRAS and PEPS for Mexico; B3, JCP and the average-cost rule for Brazil). Japanese and Russian show them in English.
 
+## Dependencies per platform
+
+| | Use | Unit tests | Browser test (`tests/smoke.mjs`) |
+|---|---|---|---|
+| **Linux** | any current browser, nothing to install | Node 20+ | Node 20+, Playwright and its Chromium |
+| **macOS** | any current browser, nothing to install | Node 20+ | Node 20+, Playwright and its Chromium |
+| **Windows** | any current browser, nothing to install | Node 20+ | not tried on Windows |
+
+Multi-monitor detection needs Chrome or Edge. Node:
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install nodejs
+```
+
+```
+# Debian / Ubuntu
+sudo apt install nodejs
+```
+
+```
+# macOS, Homebrew only
+brew install node
+```
+
+```
+# Windows
+winget install --id OpenJS.NodeJS.LTS
+```
+
+Playwright is imported from the path at the top of `tests/smoke.mjs`: the copy in the Topo
+repository's `tests/` (`npm install` there, then `npx playwright install chromium`).
+
 ## Running it
 
 It is a static site: serve the folder with any web server (for example `python3 -m http.server`) or use GitHub Pages. There is no build step, no npm runtime dependency and no CDN; fonts are self-hosted.
