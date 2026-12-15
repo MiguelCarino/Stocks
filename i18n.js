@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        "JavaScript licence information": "Información de licencias de JavaScript",
         "%D period": "Periodo de %D",
         "%K period": "Periodo de %K",
         "%K smoothing": "Suavizado de %K",
@@ -1552,6 +1553,7 @@ const I18N = {
         'Next {n} days': 'Próximos {n} días',
     },
     'pt-BR': {
+        "JavaScript licence information": "Informações de licença do JavaScript",
         "%D period": "Período do %D",
         "%K period": "Período do %K",
         "%K smoothing": "Suavização do %K",
@@ -3088,6 +3090,7 @@ const I18N = {
         'Next {n} days': 'Próximos {n} dias',
     },
     ru: {
+        "JavaScript licence information": "Сведения о лицензиях JavaScript",
         "%D period": "Период %D",
         "%K period": "Период %K",
         "%K smoothing": "Сглаживание %K",
@@ -4624,6 +4627,7 @@ const I18N = {
         'Next {n} days': 'Следующие {n} дн.',
     },
     ja: {
+        "JavaScript licence information": "JavaScriptのライセンス情報",
         "%D period": "%D の期間",
         "%K period": "%K の期間",
         "%K smoothing": "%K の平滑化",
