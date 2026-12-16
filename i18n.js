@@ -6,7 +6,7 @@
 
 const I18N = {
     es: {
-        "JavaScript licence information": "Información de licencias de JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.",
         "%D period": "Periodo de %D",
         "%K period": "Periodo de %K",
         "%K smoothing": "Suavizado de %K",
@@ -1553,7 +1553,7 @@ const I18N = {
         'Next {n} days': 'Próximos {n} días',
     },
     'pt-BR': {
-        "JavaScript licence information": "Informações de licença do JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.",
         "%D period": "Período do %D",
         "%K period": "Período do %K",
         "%K smoothing": "Suavização do %K",
@@ -3090,7 +3090,7 @@ const I18N = {
         'Next {n} days': 'Próximos {n} dias',
     },
     ru: {
-        "JavaScript licence information": "Сведения о лицензиях JavaScript",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.",
         "%D period": "Период %D",
         "%K period": "Период %K",
         "%K smoothing": "Сглаживание %K",
@@ -4627,7 +4627,7 @@ const I18N = {
         'Next {n} days': 'Следующие {n} дн.',
     },
     ja: {
-        "JavaScript licence information": "JavaScriptのライセンス情報",
+        "JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.": "JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。",
         "%D period": "%D の期間",
         "%K period": "%K の期間",
         "%K smoothing": "%K の平滑化",
