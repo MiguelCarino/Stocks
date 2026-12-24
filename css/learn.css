@@ -40,7 +40,7 @@
 .learn-chip.active{border-color:var(--accent);color:var(--accent);background:var(--accent-faint);}
 .lgi-lv{font-family:var(--mono);font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;
   border:1px solid var(--border);border-radius:4px;padding:1px 5px;color:var(--text-muted);white-space:nowrap;}
-.lgi-lv.lv-beginner{color:var(--ok);border-color:rgba(34,197,94,.35);}
+.lgi-lv.lv-beginner{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 35%, transparent);}
 .lgi-lv.lv-standard{color:var(--accent);border-color:var(--accent-dim);}
 .lgi-lv.lv-pro{color:var(--text-sec);border-color:var(--border-hi);}
 
@@ -100,7 +100,7 @@
 .learn-card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:12px;border:1px solid var(--border);border-radius:6px;
   background:var(--bg);color:var(--text);cursor:pointer;transition:.15s;font-family:var(--sans);}
 .learn-card:hover,.learn-card:focus-visible{border-color:var(--accent);background:var(--accent-faint);outline:none;}
-.learn-card.done{border-color:rgba(34,197,94,.3);}
+.learn-card.done{border-color:color-mix(in srgb, var(--ok) 30%, transparent);}
 .learn-card-top{display:flex;gap:8px;align-items:center;}
 .learn-card-t{font-weight:600;font-size:.86rem;}
 .learn-card-s{font-size:.74rem;line-height:1.5;color:var(--text-sec);}
