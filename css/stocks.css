@@ -30,8 +30,8 @@ a{color:var(--accent);}
   color:var(--text-sec);white-space:nowrap;cursor:pointer;transition:.15s;}
 .sess-chip:hover{border-color:var(--border-hi);background:var(--accent-faint);}
 .sc-dot{width:7px;height:7px;border-radius:50%;background:var(--text-muted);flex-shrink:0;}
-.sess-chip[data-state="open"]{color:var(--ok);border-color:rgba(34,197,94,.4);}
-.sess-chip[data-state="open"] .sc-dot{background:var(--ok);box-shadow:0 0 6px rgba(34,197,94,.6);}
+.sess-chip[data-state="open"]{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 40%, transparent);}
+.sess-chip[data-state="open"] .sc-dot{background:var(--ok);box-shadow:0 0 6px color-mix(in srgb, var(--ok) 60%, transparent);}
 .sess-chip[data-state="pre"],.sess-chip[data-state="post"]{color:var(--accent);border-color:var(--accent-dim);}
 .sess-chip[data-state="pre"] .sc-dot,.sess-chip[data-state="post"] .sc-dot{background:var(--accent);}
 .sess-chip[data-state="holiday"]{color:var(--accent-hi);border-color:var(--accent-dim);}
@@ -119,7 +119,7 @@ select.input{-webkit-appearance:none;appearance:none;}
 /* delta chip (new branding component) */
 .delta{display:inline-flex;align-items:center;gap:3px;font-family:var(--mono);font-size:.72rem;font-weight:600;
   padding:2px 6px;border-radius:4px;white-space:nowrap;}
-.delta.up{color:var(--ok);background:rgba(34,197,94,.1);}
+.delta.up{color:var(--ok);background:color-mix(in srgb, var(--ok) 10%, transparent);}
 .delta.down{color:var(--err);background:rgba(239,68,68,.1);}
 .delta.flat{color:var(--text-muted);background:var(--border);}
 
@@ -135,7 +135,7 @@ select.input{-webkit-appearance:none;appearance:none;}
 .tag.basis.unstated{color:var(--text-muted);opacity:.8;font-style:italic;}
 .tag.always{color:var(--accent);border-color:var(--accent-dim);}
 .tag.closed{color:var(--text-sec);border-color:var(--border-hi);}
-.tag.live{color:var(--ok);border-color:rgba(34,197,94,.4);}
+.tag.live{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 40%, transparent);}
 .tag.stale{color:var(--err);border-color:rgba(239,68,68,.45);background:rgba(239,68,68,.08);}
 .tag.approx{color:var(--accent);border-style:dashed;border-color:var(--accent-dim);}
 .tag.uncovered{color:var(--warn,#f59e0b);border-color:rgba(245,158,11,.45);background:rgba(245,158,11,.08);}
@@ -148,9 +148,9 @@ select.input{-webkit-appearance:none;appearance:none;}
 .card-spark{margin:6px 0;height:40px;}
 .spark{width:100%;height:40px;display:block;}
 .spark-line{stroke-width:1.5;vector-effect:non-scaling-stroke;}
-.spark.up .spark-line,.spark.up .spark-dot{stroke:var(--ok);fill:var(--ok);}
-.spark.down .spark-line,.spark.down .spark-dot{stroke:var(--err);fill:var(--err);}
-.spark.flat .spark-line,.spark.flat .spark-dot{stroke:var(--accent);fill:var(--accent);}
+.spark.up .spark-line{stroke:var(--ok);fill:none;} .spark.up .spark-dot{fill:var(--ok);}
+.spark.down .spark-line{stroke:var(--err);fill:none;} .spark.down .spark-dot{fill:var(--err);}
+.spark.flat .spark-line{stroke:var(--accent);fill:none;} .spark.flat .spark-dot{fill:var(--accent);}
 .spark-area{fill:currentColor;opacity:.08;}
 .spark.up .spark-area{color:var(--ok);} .spark.down .spark-area{color:var(--err);} .spark.flat .spark-area{color:var(--accent);}
 .spark-dot{stroke:none;}
@@ -449,7 +449,7 @@ table.data.led-table th,table.data.led-table td{padding:5px 8px;}
 table.data.led-table thead th{position:sticky;top:0;z-index:1;}
 .led-type{display:flex;gap:4px;align-items:center;}
 .led-type .tag{font-size:.56rem;}
-.led-t-buy{color:var(--ok);border-color:rgba(34,197,94,.4);}
+.led-t-buy{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 40%, transparent);}
 .led-t-sell{color:var(--err);border-color:rgba(239,68,68,.45);}
 .led-t-dividend,.led-t-interest{color:var(--accent);border-color:var(--accent-dim);}
 .led-note{max-width:22ch;overflow:hidden;text-overflow:ellipsis;color:var(--text-sec);}
@@ -471,7 +471,7 @@ table.data.led-table thead th{position:sticky;top:0;z-index:1;}
 .imp-step{display:flex;flex-direction:column;gap:10px;}
 .imp-step[hidden]{display:none;}
 .imp-summary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.8rem;}
-.imp-n.ok{color:var(--ok);border-color:rgba(34,197,94,.4);}
+.imp-n.ok{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 40%, transparent);}
 .imp-n.err{color:var(--err);border-color:rgba(239,68,68,.45);}
 .imp-map-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:8px;}
 .imp-map-grid .input.sm{height:28px;}
@@ -494,7 +494,7 @@ table.data.led-table thead th{position:sticky;top:0;z-index:1;}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 .lvl-btn{gap:6px;}
 .lvl-btn .lvl-ico{color:var(--accent);font-size:.8rem;}
-body[data-level="beginner"] .lvl-btn{border-color:rgba(34,197,94,.4);color:var(--ok);}
+body[data-level="beginner"] .lvl-btn{border-color:color-mix(in srgb, var(--ok) 40%, transparent);color:var(--ok);}
 body[data-level="pro"] .lvl-btn{border-color:var(--border-hi);color:var(--text);}
 .cs-btn:focus-visible,.seg-btn:focus-visible,.btn-primary:focus-visible,.sess-chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
 .level-pop{position:fixed;z-index:260;width:min(340px,calc(100vw - 16px));padding:14px;display:flex;flex-direction:column;gap:10px;
@@ -527,7 +527,7 @@ body[data-level="pro"] .lvl-btn{border-color:var(--border-hi);color:var(--text);
 .prov-name strong{display:block;font-family:var(--display);font-size:.82rem;margin-bottom:3px;}
 .prov-q{display:block;color:var(--text-muted);font-size:.68rem;line-height:1.45;margin-top:2px;}
 .prov-st{font-family:var(--mono);font-size:.64rem;border:1px solid var(--border);border-radius:4px;padding:2px 6px;white-space:nowrap;color:var(--text-sec);}
-.prov-st.ok{color:var(--ok);border-color:rgba(34,197,94,.4);}
+.prov-st.ok{color:var(--ok);border-color:color-mix(in srgb, var(--ok) 40%, transparent);}
 .prov-st.warn{color:var(--accent);border-color:var(--accent-dim);}
 .prov-st.bad{color:var(--err);border-color:rgba(239,68,68,.45);}
 .prov-st.off{color:var(--text-muted);}

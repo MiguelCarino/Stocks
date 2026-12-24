@@ -138,7 +138,7 @@ export function createChart(container, opts = {}) {
       grid: v('--chart-grid', v('--border', '#262626')),
       axis: v('--chart-axis', v('--text-muted', '#666')),
       text: v('--text', '#fff'), textSec: v('--text-sec', '#a3a3a3'),
-      accent: v('--accent', '#eab308'), up: v('--ok', '#22c55e'), down: v('--err', '#ef4444'),
+      accent: v('--accent', '#eab308'), up: v('--ok', '#6cf489'), down: v('--err', '#ef4444'),
       cross: v('--chart-cross', v('--text-sec', '#a3a3a3')),
       font: v('--mono', 'ui-monospace, monospace'),
       series: [1, 2, 3, 4, 5, 6].map((k) => v('--chart-s' + k, '')).filter(Boolean),
